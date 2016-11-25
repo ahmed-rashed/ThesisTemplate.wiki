@@ -1,0 +1,1 @@
+This is a sample thesis created by using LyX with Arabic support.
